@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#E9E6DC"/>
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#CBC6B8" stroke-width="0.6" stroke-opacity="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="800" fill="url(#g)"/>
+  <rect x="24" y="24" width="1232" height="752" stroke="#1B241E" stroke-width="1" stroke-opacity="0.35"/>
+  <path d="M24 52 H44 M52 24 V44 M1228 24 V44 M1256 52 H1236 M24 748 H44 M52 776 V756 M1228 776 V756 M1256 748 H1236" stroke="#B35C3E" stroke-width="1.5"/>
+  <text x="52" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2" fill="#2E4A36">FIG. 06 // PRJ-06 · 6-LAYER FPGA–DDR3 PCB</text>
+  <text x="1228" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#B35C3E">PLACEHOLDER · DROP ALTIUM 3D / GERBER</text>
+  <!-- Left: BGA fanout + length matched serpentine diff pair -->
+  <rect x="96" y="140" width="690" height="420" fill="#F4F1EA" stroke="#1B241E" stroke-width="1.5"/>
+  <text x="122" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4A564D">BGA FAN-OUT &amp; LENGTH-MATCHED DIFFERENTIAL ROUTING</text>
+  <!-- FPGA BGA grid -->
+  <rect x="132" y="220" width="180" height="180" fill="#2E4A36" fill-opacity="0.1" stroke="#2E4A36" stroke-width="1.5"/>
+  <g fill="#1B241E">
+    <circle cx="158" cy="246" r="4"/><circle cx="182" cy="246" r="4"/><circle cx="206" cy="246" r="4"/><circle cx="230" cy="246" r="4"/><circle cx="254" cy="246" r="4"/><circle cx="278" cy="246" r="4"/>
+    <circle cx="158" cy="270" r="4"/><circle cx="182" cy="270" r="4"/><circle cx="206" cy="270" r="4"/><circle cx="230" cy="270" r="4"/><circle cx="254" cy="270" r="4"/><circle cx="278" cy="270" r="4"/>
+    <circle cx="158" cy="294" r="4"/><circle cx="182" cy="294" r="4"/><circle cx="206" cy="294" r="4"/><circle cx="230" cy="294" r="4"/><circle cx="254" cy="294" r="4"/><circle cx="278" cy="294" r="4"/>
+    <circle cx="158" cy="318" r="4"/><circle cx="182" cy="318" r="4"/><circle cx="206" cy="318" r="4"/><circle cx="230" cy="318" r="4"/><circle cx="254" cy="318" r="4"/><circle cx="278" cy="318" r="4"/>
+    <circle cx="158" cy="342" r="4"/><circle cx="182" cy="342" r="4"/><circle cx="206" cy="342" r="4"/><circle cx="230" cy="342" r="4"/><circle cx="254" cy="342" r="4"/><circle cx="278" cy="342" r="4"/>
+    <circle cx="158" cy="366" r="4"/><circle cx="182" cy="366" r="4"/><circle cx="206" cy="366" r="4"/><circle cx="230" cy="366" r="4"/><circle cx="254" cy="366" r="4"/><circle cx="278" cy="366" r="4"/>
+  </g>
+  <text x="222" y="426" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1B241E">FPGA (BGA)</text>
+  <!-- Differential tuned serpentines -->
+  <path d="M312 270 H380 L400 250 H435 V285 H455 V250 H475 V285 H495 V250 H515 L535 270 H610" stroke="#B35C3E" stroke-width="2.2"/>
+  <path d="M312 280 H380 L400 260 H435 V295 H455 V260 H475 V295 H495 V260 H515 L535 280 H610" stroke="#B35C3E" stroke-width="2.2" stroke-opacity="0.65"/>
+  <path d="M312 340 H410 L435 315 H555 L580 340 H610" stroke="#2E4A36" stroke-width="2"/>
+  <path d="M312 350 H410 L435 325 H555 L580 350 H610" stroke="#2E4A36" stroke-width="2" stroke-opacity="0.65"/>
+  <!-- DDR3 IC -->
+  <rect x="610" y="230" width="136" height="160" fill="#E9E6DC" stroke="#1B241E" stroke-width="1.6"/>
+  <text x="678" y="305" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#1B241E">DDR3</text>
+  <text x="678" y="325" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4A564D">SDRAM</text>
+  <text x="460" y="492" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4A564D">CONTROLLED IMPEDANCE · LENGTH-MATCHED BUSES · DRC PASS</text>
+  <!-- Right: 6-Layer stackup cross-section -->
+  <rect x="830" y="140" width="354" height="420" fill="#F4F1EA" stroke="#1B241E" stroke-width="1.5"/>
+  <text x="856" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1B241E">6-LAYER STACKUP</text>
+  <g transform="translate(856, 212)">
+    <rect x="0" y="0" width="302" height="32" fill="#B35C3E" fill-opacity="0.28" stroke="#B35C3E"/><text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1B241E">L1 · TOP SIGNAL</text>
+    <rect x="0" y="52" width="302" height="32" fill="#1B241E" fill-opacity="0.14" stroke="#1B241E"/><text x="14" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1B241E">L2 · GND PLANE</text>
+    <rect x="0" y="104" width="302" height="32" fill="#2E4A36" fill-opacity="0.2" stroke="#2E4A36"/><text x="14" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1B241E">L3 · SIG1 (INNER)</text>
+    <rect x="0" y="156" width="302" height="32" fill="#2E4A36" fill-opacity="0.2" stroke="#2E4A36"/><text x="14" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1B241E">L4 · SIG2 (INNER)</text>
+    <rect x="0" y="208" width="302" height="32" fill="#B35C3E" fill-opacity="0.18" stroke="#B35C3E"/><text x="14" y="229" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1B241E">L5 · PWR PLANE</text>
+    <rect x="0" y="260" width="302" height="32" fill="#1B241E" fill-opacity="0.14" stroke="#1B241E"/><text x="14" y="281" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1B241E">L6 · BOTTOM</text>
+  </g>
+  <rect x="420" y="655" width="440" height="44" fill="#F4F1EA" stroke="#1B241E" stroke-width="1" stroke-opacity="0.4"/>
+  <text x="640" y="683" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.2" fill="#1B241E">REPLACE: /public/images/fpga-ddr3.png</text>
+  <text x="52" y="746" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4A564D">ALTIUM DESIGNER · DIFFERENTIAL PAIRS · SMT</text>
+  <text x="1228" y="746" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4A564D">16:10 PLATE (1280 × 800)</text>
+</svg>

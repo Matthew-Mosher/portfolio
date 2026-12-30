@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#E9E6DC"/>
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#CBC6B8" stroke-width="0.6" stroke-opacity="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="800" fill="url(#g)"/>
+  <rect x="24" y="24" width="1232" height="752" stroke="#1B241E" stroke-width="1" stroke-opacity="0.35"/>
+  <path d="M24 52 H44 M52 24 V44 M1228 24 V44 M1256 52 H1236 M24 748 H44 M52 776 V756 M1228 776 V756 M1256 748 H1236" stroke="#B35C3E" stroke-width="1.5"/>
+  <text x="52" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2" fill="#2E4A36">FIG. 04 // PRJ-04 · GROUND BOUNCE PCB &amp; TRANSIENT</text>
+  <text x="1228" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#B35C3E">PLACEHOLDER · DROP SCOPE CAPTURE / PCB</text>
+  <!-- Oscilloscope plot box -->
+  <rect x="96" y="135" width="660" height="420" fill="#F4F1EA" stroke="#1B241E" stroke-width="1.5"/>
+  <path d="M96 240 H756 M96 345 H756 M96 450 H756 M228 135 V555 M360 135 V555 M492 135 V555 M624 135 V555" stroke="#CBC6B8" stroke-width="1" stroke-dasharray="3 4"/>
+  <!-- Breadboard trace (small bounce) -->
+  <path d="M110 450 H290 L300 434 L312 458 L324 446 L336 450 H740" stroke="#2E4A36" stroke-width="2.2"/>
+  <!-- Serpentine SMD PCB trace (3.02V spike) -->
+  <path d="M110 450 H290 L305 180 L328 505 L350 280 L376 472 L405 395 L436 458 L470 442 L510 450 H740" stroke="#B35C3E" stroke-width="2.6"/>
+  <text x="320" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#B35C3E">3.02 V PEAK · 35 ns (710 nH)</text>
+  <text x="530" y="425" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#2E4A36">BREADBOARD: 50 mV · 20 ns (8.17 nH)</text>
+  <text x="116" y="538" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4A564D">CH1: 50Ω COAX PROBE · 100 kHz CLOCK RESET</text>
+  <!-- Serpentine PCB return path diagram on right -->
+  <rect x="810" y="135" width="374" height="420" fill="#F4F1EA" stroke="#1B241E" stroke-width="1.5"/>
+  <text x="836" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1B241E">2-LAYER PCB · SERPENTINE GND</text>
+  <rect x="880" y="210" width="90" height="70" fill="#2E4A36" fill-opacity="0.16" stroke="#2E4A36" stroke-width="1.4"/>
+  <text x="925" y="250" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1B241E">D-FF</text>
+  <!-- Windy copper trace -->
+  <path d="M925 280 V315 H1080 V350 H880 V385 H1080 V420 H880 V455 H1080 V495" stroke="#B35C3E" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="1080" cy="500" r="8" fill="#1B241E"/>
+  <text x="836" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4A564D">PARASITIC INDUCTANCE TRACE</text>
+  <rect x="420" y="655" width="440" height="44" fill="#F4F1EA" stroke="#1B241E" stroke-width="1" stroke-opacity="0.4"/>
+  <text x="640" y="683" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.2" fill="#1B241E">REPLACE: /public/images/ground-bounce.jpg</text>
+  <text x="52" y="746" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4A564D">ECE 173 · 2-LAYER PCB · SIGNAL INTEGRITY</text>
+  <text x="1228" y="746" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4A564D">16:10 PLATE (1280 × 800)</text>
+</svg>

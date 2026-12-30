@@ -1,0 +1,104 @@
+% Consolidated Resume - US Letter, pdflatex compatible
+% Reminder before submitting:
+% 1. CORDIC modes updated to 8 to match your project notes (change back if 12 is accurate).
+% 2. Confirm you are ready to discuss SystemVerilog, Formal Verification, OpenSTA, and Ngspice.
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{url}
+\usepackage{parskip}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[top=0.45in, bottom=0.45in, left=0.5in, right=0.5in]{geometry}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fontawesome5}
+\usepackage[unicode, draft=false]{hyperref}
+
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+\pagestyle{empty}
+
+\begin{document}
+
+% Header
+\begin{tabularx}{\linewidth}{@{} C @{}}
+{\Huge\textbf{Matthew Mosher}} \\[4pt]
+\href{https://www.linkedin.com/in/matthew-t-mosher/}{\raisebox{-0.05\height}\faLinkedin\ matthew-t-mosher} \ $|$ \ 
+\href{mailto:matthewtmosher22@gmail.com}{\raisebox{-0.05\height}\faEnvelope\ matthewtmosher22@gmail.com} \ $|$ \ 
+\href{tel:+19495376719}{\raisebox{-0.05\height}\faMobile\ +1 949-537-6719} \\
+\end{tabularx}
+
+% Education
+\section{Education}
+
+\begin{tabularx}{\linewidth}{@{}l L@{}}
+\multicolumn{2}{@{}l@{}}{\textbf{University of California, Santa Cruz}} \\[2pt]
+2025 -- June 2026 & \textbf{M.S. in Computer Science and Engineering} (GPA: 3.88) \\
+\small\text{Coursework:} & \small VLSI Digital System Design, Computer Architecture, Agile Hardware Design, Embedded Operating Systems \\[4pt]
+2021 -- June 2025 & \textbf{B.S. in Computer Engineering} (GPA: 3.79) \\
+\small\text{Coursework:} & \small ASIC Systems Design (Verilog), High-Speed Digital Design, Electronic Circuits, Logic Design
+\end{tabularx}
+\vspace{-8pt}
+
+% Work Experience
+\section{Work Experience}
+
+\vspace{1pt}
+\noindent\textbf{Graduate Student Researcher}, UC Santa Cruz (VAMA Lab, Prof. Scott Beamer) \hfill Sept 2025 to June 2026
+\begin{itemize}[nosep, topsep=-2pt, leftmargin=1.1em, itemsep=1.5pt, label=--]
+\item Evaluated an existing lab RTL codebase, surveyed modern cryptographic hardware algorithms to pivot project direction, and independently designed and documented an open source hardware generator.
+\item Built automated verification suites in Python and ChiselTest. Combined deterministic unit tests, randomized fuzzing, and golden reference models to validate configurable RTL hardware designs.
+\item Ran synthesis, place and route, and power-performance-area benchmarks using Yosys and OpenLane2 to compare multiplier, reduction, and SRAM architectures. Presented findings regularly to the research group.
+\end{itemize}
+
+\vspace{1pt}
+\noindent\textbf{Engineering Aide \& CNC Machinist}, Lasergraphics Inc. \hfill Summers 2022, 2023, 2024
+\begin{itemize}[nosep, topsep=-2pt, leftmargin=1.1em, itemsep=1.5pt, label=--]
+\item Supported engineering and production teams by fabricating custom parts on CNC mills, routers, and manual lathes, sourcing components, and preparing hardware kits for assembly.
+\end{itemize}
+
+\vspace{1pt}
+\noindent\textbf{Senior Maintenance Technician}, UC Santa Cruz Housing \hfill School Term 2021 to 2025
+\begin{itemize}[nosep, topsep=-2pt, leftmargin=1.1em, itemsep=1.5pt, label=--]
+\item Independently diagnosed and repaired electrical, mechanical, and plumbing issues across campus facilities. Trained new technicians on diagnostic tools, safety protocols, and standard procedures.
+\end{itemize}
+
+% Projects
+\section{Hardware \& Systems Projects}
+
+\vspace{2pt}
+\noindent\textbf{Parameterized Poseidon2 Hash Accelerator} \hfill \href{https://drive.google.com/file/d/1VEyJwqVh3bU4JWhOa0TZIdl-Iu017Cb8/view}{Project Report}\\[2pt]
+Designed and verified a configurable ASIC hardware generator in Chisel/Scala supporting multiple data widths and cryptographic primes. Time multiplexed a pipelined multiplier with shared datapath logic to cut total silicon area by 20\% (up to 25\% for 256 bit widths) and overlapped pipeline stages to reduce cycle latency by 5\%. Controlled the datapath with a FSM and built pipelined modular multipliers and reducers. Reached 77 MHz on SkyWater 130nm and projected 4x to 24x throughput speedups over a CPU baseline when scaled to a 7nm node.
+
+\vspace{-1pt}
+\noindent\textbf{Parameterized CORDIC Coprocessor} \hfill \href{https://github.com/Mohound22/CHISEL-CORDIC}{GitHub Repo}\\[2pt]
+Built a multiplierless fixed point coprocessor in Chisel/Scala supporting 8 trigonometric, hyperbolic, and linear functions for FPGA/ASIC targets. Added compile time flags to prune unused logic and minimize gate area, and validated accurate behavior across edge cases using a three tier test suite.
+
+\vspace{-1pt}
+\noindent\textbf{Multi Lookahead Offset Prefetcher (MLOP) in gem5 simulator}\\[2pt]
+Jointly implemented a parameterized C++ cache prefetcher in the gem5 simulator within an 8.5 KB hardware budget to balance cache miss coverage and timeliness. Benchmarked against Stride, BOP, and Bingo across 14 PARSEC and NAS workloads, achieving the highest average IPC and maintaining over 40\% miss coverage on every workload.
+
+\vspace{-1pt}
+\noindent\textbf{High Speed FPGA to DDR3 Interface \& Ground Bounce Characterization PCBs}\\[2pt]
+Routed a six layer FPGA to DDR3 board in Altium Designer with an impedance controlled BGA fan out, differential pairs, and length matched data buses. Separately designed, hand soldered, and brought up a two layer digital test board with dedicated test points to characterize the ground bounce phenomenon. Used multimeter checks and oscilloscope probing to isolate parasitic inductance and document signal integrity.
+
+% Technical Skills & Leadership
+\section{Technical Skills \& Leadership}
+\vspace{1pt}
+\begin{tabularx}{\linewidth}{@{}l L@{}}
+\textbf{HDLs \& Verification:} & Verilog, SystemVerilog, Chisel, RTL Design, Finite State Machines, Pipelining, RTL Simulation, Formal Verification, Golden Model Verification, Automated Fuzzing, VLSI \\[2pt]
+\textbf{EDA \& Bench Tools:} & Yosys, OpenLane2, OpenSTA, Ngspice, RTL to GDSII, gem5, Altium Designer, Oscilloscope, Multimeter, Spectrum Analyzer, SolidWorks \\[2pt]
+\textbf{Software \& Platforms:} & Python, C, C++, Scala, MATLAB, Linux, Windows, I2C, Git \\[2pt]
+\textbf{Leadership:} & Tau Beta Pi Engineering Honor Society (Treasurer), UCSC Backpacking Club (Officer)
+\end{tabularx}
+
+\end{document}

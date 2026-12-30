@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Archival Field Paper palette (from DESIGN.md) */
+  --color-canvas: #F4F1EA;
+  --color-moss: #E9E6DC;
+  --color-ink: #1B241E;
+  --color-ink-muted: #4A564D;
+  --color-forest: #2E4A36;
+  --color-copper: #B35C3E;
+  --color-rule: #CBC6B8;
+
+  /* Font families wired to next/font/google CSS variables */
+  --font-serif: var(--font-fraunces), "Fraunces", Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  background-color: #F4F1EA;
+  color: #1B241E;
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Subtle archival paper grain overlay (2–3% opacity, GPU-friendly, non-blocking) */
+.paper-grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 200px 200px;
+}
+
+/* Copper focus ring matching DESIGN.md accessibility spec */
+:focus-visible {
+  outline: 2px solid #B35C3E;
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: #2E4A36;
+  color: #F4F1EA;
+}
+
+/* Crisp hairline scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E9E6DC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBC6B8;
+  border: 1px solid #E9E6DC;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4A564D;
+}
+
+/* Subtle field-log active indicator blink */
+@keyframes status-blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.status-blink {
+  animation: status-blink 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

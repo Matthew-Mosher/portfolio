@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#133322"/>
+  <rect x="24" y="24" width="1232" height="752" stroke="#F4F1EA" stroke-width="1" stroke-opacity="0.22"/>
+  <text x="52" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2" fill="#E9E6DC" fill-opacity="0.78">MATTHEW MOSHER  //  CSE 228A AGILE HARDWARE DESIGN</text>
+  <text x="1228" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2" fill="#E0A588">FIG. 02.A // SIMPLIFIED DATAPATH</text>
+  <text x="640" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="44" letter-spacing="1" fill="#F4F1EA">Unified CORDIC Core Architecture</text>
+
+  <!-- Loopback line -->
+  <path d="M880 280 V206 H400 V280" stroke="#F4F1EA" stroke-width="2.2"/>
+  <polygon points="400,280 393,266 407,266" fill="#F4F1EA"/>
+  <text x="640" y="194" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#E0A588">IF CYCLE COUNT &lt; MAX CYCLES</text>
+
+  <!-- Inputs arrow -->
+  <text x="165" y="314" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#F4F1EA">INPUTS</text>
+  <path d="M115 335 L200 326 L215 352 L305 336" stroke="#F4F1EA" stroke-width="2"/>
+  <polygon points="308,335 293,330 296,344" fill="#F4F1EA"/>
+
+  <!-- Main blocks -->
+  <rect x="308" y="280" width="184" height="148" fill="#1B241E" stroke="#F4F1EA" stroke-width="1.8"/>
+  <text x="400" y="346" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#F4F1EA">X, Y, Z</text>
+  <text x="400" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#F4F1EA">REGISTERS</text>
+
+  <line x1="492" y1="354" x2="544" y2="354" stroke="#F4F1EA" stroke-width="2"/>
+  <polygon points="548,354 535,347 535,361" fill="#F4F1EA"/>
+
+  <rect x="548" y="280" width="184" height="148" fill="#1B241E" stroke="#F4F1EA" stroke-width="1.8"/>
+  <text x="640" y="360" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#F4F1EA">SHIFTER</text>
+
+  <line x1="732" y1="354" x2="784" y2="354" stroke="#F4F1EA" stroke-width="2"/>
+  <polygon points="788,354 775,347 775,361" fill="#F4F1EA"/>
+
+  <rect x="788" y="280" width="184" height="148" fill="#1B241E" stroke="#F4F1EA" stroke-width="1.8"/>
+  <text x="880" y="346" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#F4F1EA">ADDER /</text>
+  <text x="880" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#F4F1EA">SUBTRACTOR</text>
+
+  <!-- Direct X/Y/Z bypass under shifter -->
+  <path d="M400 428 V456 H854 V431" stroke="#E9E6DC" stroke-width="1.6" stroke-opacity="0.8"/>
+  <polygon points="854,428 847,440 861,440" fill="#E9E6DC"/>
+
+  <!-- Outputs arrow -->
+  <line x1="972" y1="354" x2="1126" y2="354" stroke="#F4F1EA" stroke-width="2"/>
+  <polygon points="1132,354 1118,347 1118,361" fill="#F4F1EA"/>
+  <text x="1058" y="338" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#F4F1EA">OUTPUTS</text>
+
+  <!-- Cycle count + Arctan LUT -->
+  <text x="180" y="544" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#F4F1EA">0</text>
+  <path d="M135 558 L208 552 L222 578 L305 568" stroke="#F4F1EA" stroke-width="1.8"/>
+  <polygon points="308,567 294,562 296,576" fill="#F4F1EA"/>
+
+  <rect x="308" y="502" width="184" height="122" fill="#1B241E" stroke="#F4F1EA" stroke-width="1.8"/>
+  <text x="400" y="558" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#F4F1EA">CYCLE</text>
+  <text x="400" y="582" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#F4F1EA">COUNT</text>
+
+  <line x1="492" y1="564" x2="784" y2="564" stroke="#F4F1EA" stroke-width="1.8"/>
+  <polygon points="788,564 775,557 775,571" fill="#F4F1EA"/>
+  <text x="640" y="550" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#E9E6DC">INDEX</text>
+
+  <!-- +1 feedback block -->
+  <path d="M640 564 V648 H608" stroke="#F4F1EA" stroke-width="1.8"/>
+  <rect x="540" y="626" width="68" height="44" fill="#1B241E" stroke="#F4F1EA" stroke-width="1.6"/>
+  <text x="574" y="654" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#E0A588">+1</text>
+  <path d="M540 648 H400 V627" stroke="#F4F1EA" stroke-width="1.8"/>
+  <polygon points="400,624 393,636 407,636" fill="#F4F1EA"/>
+
+  <!-- ARCTAN LUT cylinder -->
+  <path d="M788 518 A92 20 0 0 1 972 518 V616 A92 20 0 0 1 788 616 Z" fill="#1B241E" stroke="#F4F1EA" stroke-width="1.8"/>
+  <ellipse cx="880" cy="518" rx="92" ry="20" fill="#1B241E" stroke="#F4F1EA" stroke-width="1.8"/>
+  <text x="880" y="570" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#F4F1EA">ARCTAN</text>
+  <text x="880" y="592" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#F4F1EA">LUT</text>
+  <path d="M880 498 V431" stroke="#F4F1EA" stroke-width="1.8"/>
+  <polygon points="880,428 873,440 887,440" fill="#F4F1EA"/>
+
+  <!-- Bottom specs strip from FinalPresentation.pdf Slide 4 -->
+  <line x1="52" y1="704" x2="1228" y2="704" stroke="#F4F1EA" stroke-opacity="0.24" stroke-width="1"/>
+  <text x="52" y="738" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#E9E6DC">CIRCULAR: Sin/Cos, Atan/Mag · K = 1.64676 · |z| &lt; π/2</text>
+  <text x="640" y="738" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#E9E6DC">HYPERBOLIC: Sinh/Cosh, exp, Atanh, ln · K = 0.82815 · |z| &lt; 1.118</text>
+  <text x="1228" y="738" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#E9E6DC">LINEAR: Mul/Div · |z| &lt; 2</text>
+</svg>

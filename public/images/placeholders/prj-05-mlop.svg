@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#E9E6DC"/>
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#CBC6B8" stroke-width="0.6" stroke-opacity="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="800" fill="url(#g)"/>
+  <rect x="24" y="24" width="1232" height="752" stroke="#1B241E" stroke-width="1" stroke-opacity="0.35"/>
+  <path d="M24 52 H44 M52 24 V44 M1228 24 V44 M1256 52 H1236 M24 748 H44 M52 776 V756 M1228 776 V756 M1256 748 H1236" stroke="#B35C3E" stroke-width="1.5"/>
+  <text x="52" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2" fill="#2E4A36">FIG. 05 // PRJ-05 · MLOP PREFETCHER BENCHMARK</text>
+  <text x="1228" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#B35C3E">PLACEHOLDER · DROP IPC / COVERAGE CHART</text>
+  <!-- Left: AMT bit-vector diagram -->
+  <rect x="96" y="150" width="470" height="390" fill="#F4F1EA" stroke="#1B241E" stroke-width="1.5"/>
+  <text x="122" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#1B241E">ACCESS MAP TABLE (~8.5 KB BUDGET)</text>
+  <!-- Bit vector rows -->
+  <g transform="translate(122, 220)">
+    <text x="0" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4A564D">BASE 0x0A40</text>
+    <rect x="108" y="4" width="300" height="28" fill="#E9E6DC" stroke="#1B241E" stroke-width="1"/>
+    <rect x="114" y="8" width="22" height="20" fill="#2E4A36"/><rect x="162" y="8" width="22" height="20" fill="#2E4A36"/>
+    <rect x="210" y="8" width="22" height="20" fill="#B35C3E"/><rect x="258" y="8" width="22" height="20" fill="#2E4A36"/>
+    <rect x="306" y="8" width="22" height="20" fill="#B35C3E"/><rect x="354" y="8" width="22" height="20" fill="#2E4A36"/>
+
+    <text x="0" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4A564D">BASE 0x0F80</text>
+    <rect x="108" y="54" width="300" height="28" fill="#E9E6DC" stroke="#1B241E" stroke-width="1"/>
+    <rect x="138" y="58" width="22" height="20" fill="#2E4A36"/><rect x="186" y="58" width="22" height="20" fill="#B35C3E"/>
+    <rect x="282" y="58" width="22" height="20" fill="#2E4A36"/><rect x="330" y="58" width="22" height="20" fill="#2E4A36"/>
+
+    <text x="0" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4A564D">BASE 0x12C0</text>
+    <rect x="108" y="104" width="300" height="28" fill="#E9E6DC" stroke="#1B241E" stroke-width="1"/>
+    <rect x="114" y="108" width="22" height="20" fill="#B35C3E"/><rect x="234" y="108" width="22" height="20" fill="#2E4A36"/>
+    <rect x="354" y="108" width="22" height="20" fill="#B35C3E"/>
+  </g>
+  <rect x="122" y="405" width="418" height="100" fill="#E9E6DC" stroke="#2E4A36" stroke-width="1.2"/>
+  <text x="142" y="438" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1B241E">LOOKAHEAD LEVELS: 1 .. 16</text>
+  <text x="142" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4A564D">selectBestOffsets() every 500 accesses</text>
+  <text x="142" y="486" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4A564D">14 Workloads: PARSEC (7) + NAS (7)</text>
+  <!-- Right: Stylized comparative bar chart (illustrative) -->
+  <rect x="618" y="150" width="566" height="390" fill="#F4F1EA" stroke="#1B241E" stroke-width="1.5"/>
+  <text x="644" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#1B241E">PREFETCHER COVERAGE COMPARISON (SCHEMATIC)</text>
+  <line x1="664" y1="470" x2="1140" y2="470" stroke="#1B241E" stroke-width="1.4"/>
+  <rect x="706" y="340" width="66" height="130" fill="#CBC6B8" stroke="#1B241E" stroke-width="1"/>
+  <rect x="816" y="305" width="66" height="165" fill="#4A564D" fill-opacity="0.55" stroke="#1B241E" stroke-width="1"/>
+  <rect x="926" y="290" width="66" height="180" fill="#2E4A36" fill-opacity="0.7" stroke="#1B241E" stroke-width="1"/>
+  <rect x="1036" y="232" width="66" height="238" fill="#B35C3E" stroke="#1B241E" stroke-width="1.2"/>
+  <text x="739" y="496" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4A564D">STRIDE</text>
+  <text x="849" y="496" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4A564D">BOP</text>
+  <text x="959" y="496" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4A564D">BINGO</text>
+  <text x="1069" y="496" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#B35C3E">MLOP</text>
+  <text x="1069" y="220" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#B35C3E">&gt;40% MIN</text>
+  <rect x="420" y="655" width="440" height="44" fill="#F4F1EA" stroke="#1B241E" stroke-width="1" stroke-opacity="0.4"/>
+  <text x="640" y="683" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.2" fill="#1B241E">REPLACE: /public/images/mlop.png</text>
+  <text x="52" y="746" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4A564D">CSE 220 · GEM5 SIMULATOR · C++</text>
+  <text x="1228" y="746" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4A564D">16:10 PLATE (1280 × 800)</text>
+</svg>
